@@ -1,0 +1,42 @@
+Vehicle Management System
+
+This is a vehicle management system that allows users to schedule maintenance tasks for their vehicles and track asset depreciation.
+Features
+
+    Schedule maintenance tasks for vehicles
+    Track asset depreciation
+    Generate maintenance and depreciation reports
+
+Technologies Used
+
+    Go
+    MySQL
+
+Installation
+
+    Clone the repository.
+    Install MySQL and create a new database for the application.
+    Create a .env file based on the .env.example file and update it with your database information.
+    Run go run main.go to start the application.
+
+Usage
+Schedule Maintenance Tasks
+
+To schedule maintenance tasks for a vehicle, the application checks which vehicles have not been serviced in the last 6 months or 5000 miles. For each vehicle that meets this criteria, a maintenance task is created and inserted into the database.
+Track Asset Depreciation
+
+The application calculates the depreciation for each asset based on its purchase price and depreciation rate. The depreciation value is then updated in the asset record in the database.
+Generate Reports
+
+The application can generate maintenance and depreciation reports. These reports provide an overview of all scheduled maintenance tasks and the current depreciation values for all assets.
+Contributing
+
+    Fork the repository.
+    Create a new branch for your changes.
+    Make your changes and commit them with descriptive commit messages.
+    Push your changes to your forked repository.
+    Create a pull request to merge your changes into the main repository.
+
+License
+
+This project is licensed under the MIT License. See the LICENSE file for more information.
